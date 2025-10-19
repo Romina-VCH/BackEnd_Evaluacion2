@@ -1,0 +1,65 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'miApp/css/estilo.css' %}">
+    <!--Bootstrap-->
+    <link rel="stylesheet" href="{% static 'miApp/css/bootstrap.css' %}">
+    <title>BTS</title>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="titulo_1">Magic Shop</h1>
+    </header>
+    <hr>
+
+    <nav class="navbar">
+        <div class="navdiv">
+            <ul>
+                <li><a href="{% url 'pag_principal' %}">INICIO</a></li>
+                <li><a href="{% url 'pag_categoria' 'ALBUM' %}">ÁLBUMES</a></li>
+                <li><a href="{% url 'pag_categoria' 'BT21' %}">BT21</a></li>
+                <li><a href="{% url 'pag_categoria' 'PHOTOCARDS' %}">PHTOCARDS</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <h4 class="estilo_subtitulo">La magia está en los detalles… ¡elige el tuyo!</h4>
+
+    <div class="contenedor2">
+        <div>
+            <img src="{{ producto.imagenes }}" alt="">
+        </div>
+
+        <div class="contenedor3">
+            <div>
+                <h2>{{ producto.nombre }}</h2>
+                <div>
+                    <p>{{ producto.categoria }}</p>
+                    <p>${{ producto.precio }}</p>
+                </div>
+            </div>
+            <div>
+                <p>{{ producto.descripcion }}</p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <hr>
+
+    <footer>
+        <div></div>
+    </footer>
+
+
+</body>
+
+</html>

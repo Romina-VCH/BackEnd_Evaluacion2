@@ -1,0 +1,67 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'miApp/css/estilo.css' %}">
+    <!--Bootstrap-->
+    <link rel="stylesheet" href="{% static 'miApp/css/bootstrap.css' %}">
+    <title>BTS</title>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="titulo_1">Magic Shop</h1>
+    </header>
+    <hr>
+
+    <nav class="navbar">
+        <div class="navdiv">
+            <ul>
+                <li><a href="{% url 'pag_principal' %}">INICIO</a></li>
+                <li><a href="{% url 'pag_categoria' 'ALBUM' %}">ÁLBUMES</a></li>
+                <li><a href="{% url 'pag_categoria' 'BT21' %}">BT21</a></li>
+                <li><a href="{% url 'pag_categoria' 'PHOTOCARDS' %}">PHOTOCARDS</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    <h4 class="estilo_subtitulo">Explora el universo de BTS</h4>
+    <p class="parrafo">Productos únicos, momentos únicos.</p>
+
+
+    <p class="parrafo">내가 나인 게 싫은 날
+        영영 사라지고 싶은 날
+        문을 하나 만들자 너의 맘 속에다
+        그 문을 열고 들어가면
+        이 곳이 기다릴 거야
+        믿어도 괜찮아 널 위로해줄 magic shop</p>
+
+    <div class="contenedor1">
+        {% for producto in productos_total %}
+        <div class="card card2" style="width: 18rem;">
+            <img  src="{{ producto.imagenes }}" class="card-img-top trans" alt="...">
+            <div class="card-body">
+                <p class="card-text">{{ producto.nombre }}</p>
+
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <hr>
+
+
+    <footer>
+        <div></div>
+    </footer>
+
+
+</body>
+
+</html>

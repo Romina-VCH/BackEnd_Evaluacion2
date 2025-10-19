@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+    /*hace que el padding y el borde se incluyan dentro del ancho y alto del elemento*/
+    font-size: 17px;
+}
+
+body {
+    margin: 0;
+    background-color: #dde5ea;
+}
+
+.titulo_1 {
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    height: 100px;
+    width: 100%;
+    padding: 10px;
+    font-size: 50px;
+    color: tan;
+    font-family: letra1;
+    padding-top: 50px;
+}
+
+p {
+    font-family: letra2;
+}
+
+hr {
+    border: none;
+    height: 15px;
+    background-color: tan;
+    margin-top: 0;
+    margin-bottom: 0px;
+}
+
+header {
+    background-image: url(../img/fondo_lindo.jpg);
+    max-width: 100%;
+    background-size: cover;
+    height: 150px
+}
+
+.navbar {
+    text-decoration: none;
+    background: cornsilk;
+    padding-right: 15px;
+    padding-left: 15px;
+    justify-content: center;
+}
+
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+li a {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 25px;
+    font-family: letra2;
+}
+
+.estilo_subtitulo {
+    font-family: letra2;
+    text-align: center;
+    margin-top: 70px;
+    font-size: 35px;
+}
+
+.parrafo {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+
+.contenedor1 {
+    max-width: 100%;
+    display: flex;
+    /*Poner las cosas al lado de otra*/
+    margin: 20px;
+    justify-content: center;
+    margin-bottom: 150px;
+
+}
+
+.card2 {
+    margin: 20px;
+    filter: drop-shadow(8px 7px 3px rgba(0, 0, 0, 0.5));
+}
+
+.card_3 {
+    margin-bottom: 30px;
+}
+
+.trans {
+    transition: all .5s;
+}
+
+.boton {
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: tan;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+    margin-top: 30px;
+}
+
+footer {
+    background-image: url("../img/footer.jpg");
+    height: 50px;
+    background-size: cover;
+}
+
+/*Formato agregar nuevas letras*/
+@font-face {
+    font-family: letra1;
+    src: url(../letras/Heavitas.ttf)
+}
+
+@font-face {
+    font-family: letra2;
+    src: url(../letras/GothamRnd-Bold.otf)
+}
+
+.contenedor2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 60px auto;
+    padding: 30px;
+    background: rgb(238, 211, 176);
+    border-radius: 30px;
+    width: 80%;
+}
+
+.contenedor2 img {
+    width: 350px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.contenedor3 {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    width: 400px;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+
+.contenedor3 {
+    text-align: center;
+    background: white;
+    margin: 70px;
+    padding: 30px;
+    border-radius: 100px;
+}
